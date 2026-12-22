@@ -1,0 +1,9 @@
+/data
+/.venv
+.env
+.env.*
+/.uv-cache-*
+__pycache__
+.DS_Store
+/built_datasets
+*_secret.py

@@ -1,0 +1,16 @@
+**
+!Dockerfile
+!.dockerignore
+!.python-version
+!pyproject.toml
+!uv.lock
+!src/
+!src/**
+
+# Exclude local files even when building from a working copy.
+**/__pycache__
+**/*.pyc
+**/.DS_Store
+**/.env
+**/.env.*
+**/*_secret.py
